@@ -7,12 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/st1cklett/MusiCenter_SoundCloud_Deskstop/releases/download/3.0.9/MusiCenter-3.0.9.exe"><img src="./assets/windows.svg" width="294" alt="Скачать MusiCenter 3.0.9 для Windows x64"></a>
+  <a href="https://github.com/st1cklett/MusiCenter_SoundCloud_Deskstop/releases/download/3.1.0/MusiCenter.exe"><img src="./assets/windows.svg" width="294" alt="Скачать MusiCenter 3.1.0 для Windows x64"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/st1cklett/MusiCenter_SoundCloud_Deskstop/releases/tag/3.0.9"><strong>Что нового в 3.0.9</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/st1cklett/MusiCenter_SoundCloud_Deskstop/releases/download/3.0.9/MusiCenter-3.0.9.zip"><strong>Исходники на Rust</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/st1cklett/MusiCenter_SoundCloud_Deskstop/releases/tag/3.1.0"><strong>Что нового в 3.1.0</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/st1cklett/MusiCenter_SoundCloud_Deskstop/releases/download/3.1.0/MusiCenter-3.1.0.zip"><strong>Исходники на Rust</strong></a> &nbsp;·&nbsp;
   <a href="#keys"><strong>Горячие клавиши</strong></a>
 </p>
 
@@ -148,15 +148,15 @@
 
 ## <img src="./assets/icons/install.svg" width="30" align="middle" alt=""> &nbsp;Запуск на Windows
 
-[Скачайте MusiCenter 3.0.9 для Windows x64](https://github.com/st1cklett/MusiCenter_SoundCloud_Deskstop/releases/download/3.0.9/MusiCenter-3.0.9.exe) и запустите EXE. Интерфейс и дополнения уже в пакете. Если на компьютере нет Microsoft Edge WebView2, при первом запуске приложение предложит установить его из встроенного пакета.
+[Скачайте MusiCenter 3.1.0 для Windows x64](https://github.com/st1cklett/MusiCenter_SoundCloud_Deskstop/releases/download/3.1.0/MusiCenter.exe) и запустите EXE. Интерфейс и дополнения уже в пакете. Если на компьютере нет Microsoft Edge WebView2, при первом запуске приложение предложит установить его из встроенного пакета.
 
 ### Сборка из исходников на Rust
 
 Основа приложения — **Rust и Tauri 2**. Интерфейс написан на JavaScript, HTML и CSS и встраивается в EXE при сборке.
 
-1. Скачайте [архив исходников 3.0.9](https://github.com/st1cklett/MusiCenter_SoundCloud_Deskstop/releases/download/3.0.9/MusiCenter-3.0.9.zip) из релиза и распакуйте его.
+1. Скачайте [архив исходников 3.1.0](https://github.com/st1cklett/MusiCenter_SoundCloud_Deskstop/releases/download/3.0.9/MusiCenter-3.0.9.zip) из релиза и распакуйте его.
 2. Установите [Rust для Windows](https://rustup.rs/) и Visual Studio Build Tools с компонентами C++ и Windows SDK.
-3. Откройте PowerShell в папке `MusiCenter-3.0.9`, где находится каталог `rust`.
+3. Откройте PowerShell в папке `MusiCenter-3.1.0`, где находится каталог `rust`.
 
 ```powershell
 cargo build --release --locked --manifest-path rust/tauri/Cargo.toml
