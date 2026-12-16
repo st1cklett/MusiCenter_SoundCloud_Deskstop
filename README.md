@@ -154,7 +154,7 @@
 
 Основа приложения — **Rust и Tauri 2**. Интерфейс написан на JavaScript, HTML и CSS и встраивается в EXE при сборке.
 
-1. Скачайте [архив исходников 3.1.0](https://github.com/st1cklett/MusiCenter_SoundCloud_Deskstop/releases/download/3.0.9/MusiCenter-3.0.9.zip) из релиза и распакуйте его.
+1. Скачайте [архив исходников 3.1.0](https://github.com/st1cklett/MusiCenter_SoundCloud_Deskstop/releases/download/3.1.0/MusiCenter-3.1.0.zip) из релиза и распакуйте его.
 2. Установите [Rust для Windows](https://rustup.rs/) и Visual Studio Build Tools с компонентами C++ и Windows SDK.
 3. Откройте PowerShell в папке `MusiCenter-3.1.0`, где находится каталог `rust`.
 
